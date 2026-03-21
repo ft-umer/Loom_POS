@@ -24,7 +24,32 @@ export interface CartonSale {
   quantity: number;
   quality: string;
   payment: number;
+  rate: number;
   total: number;
+}
+
+export const defaultExpenseCategories = [
+  "Rent", "Utilities", "Transport", "Salaries", "Raw Materials", "Maintenance", "Misc"
+];
+
+export interface Expense {
+  id: string;
+  date: string;
+  category: string;
+  amount: number;
+  vendor: string;
+  paymentMethod: string;
+  note: string;
+}
+
+export interface PaymentLog {
+  id: string;
+  customerId: string;
+  amount: number;
+  date: string;
+  time: string;
+  saleId?: string;
+  saleType?: "cloth" | "carton";
 }
 
 export const initialCustomers: Customer[] = [
@@ -45,10 +70,19 @@ export const initialClothSales: ClothSale[] = [
 ];
 
 export const initialCartonSales: CartonSale[] = [
-  { id: "k1", date: "2026-03-01", customerId: "cust1", quantity: 200, quality: "A-Grade", payment: 15000, total: 20000 },
-  { id: "k2", date: "2026-03-02", customerId: "cust3", quantity: 150, quality: "B-Grade", payment: 9000, total: 12000 },
-  { id: "k3", date: "2026-03-03", customerId: "cust2", quantity: 300, quality: "A-Grade", payment: 30000, total: 30000 },
-  { id: "k4", date: "2026-03-04", customerId: "cust4", quantity: 100, quality: "C-Grade", payment: 5000, total: 7000 },
-  { id: "k5", date: "2026-03-05", customerId: "cust1", quantity: 250, quality: "A-Grade", payment: 20000, total: 25000 },
-  { id: "k6", date: "2026-03-06", customerId: "cust3", quantity: 180, quality: "B-Grade", payment: 10000, total: 14400 },
+  { id: "k1", date: "2026-03-01", customerId: "cust1", quantity: 200, quality: "A-Grade", rate: 100, payment: 15000, total: 20000 },
+  { id: "k2", date: "2026-03-02", customerId: "cust3", quantity: 150, quality: "B-Grade", rate: 100, payment: 9000, total: 12000 },
+  { id: "k3", date: "2026-03-03", customerId: "cust2", quantity: 300, quality: "A-Grade", rate: 100, payment: 30000, total: 30000 },
+  { id: "k4", date: "2026-03-04", customerId: "cust4", quantity: 100, quality: "C-Grade", rate: 100, payment: 5000, total: 7000 },
+  { id: "k5", date: "2026-03-05", customerId: "cust1", quantity: 250, quality: "A-Grade", rate: 100, payment: 20000, total: 25000 },
+  { id: "k6", date: "2026-03-06", customerId: "cust3", quantity: 180, quality: "B-Grade", rate: 100, payment: 10000, total: 14400 },
+];
+
+export const initialExpenses: Expense[] = [
+  { id: "e1", date: "2026-03-01", category: "Rent", amount: 50000, vendor: "Mall Owner", paymentMethod: "Bank Transfer", note: "Monthly rent" },
+  { id: "e2", date: "2026-03-02", category: "Utilities", amount: 12000, vendor: "FESCO", paymentMethod: "Cash", note: "Electricity bill" },
+  { id: "e3", date: "2026-03-03", category: "Transport", amount: 8000, vendor: "Ali Transport", paymentMethod: "Cash", note: "Delivery charges" },
+  { id: "e4", date: "2026-03-04", category: "Salaries", amount: 75000, vendor: "Staff", paymentMethod: "Bank Transfer", note: "Worker salaries" },
+  { id: "e5", date: "2026-03-05", category: "Raw Materials", amount: 35000, vendor: "Cotton Traders", paymentMethod: "Cheque", note: "Cotton purchase" },
+  { id: "e6", date: "2026-03-06", category: "Maintenance", amount: 5000, vendor: "Mechanic Shop", paymentMethod: "Cash", note: "Machine repair" },
 ];

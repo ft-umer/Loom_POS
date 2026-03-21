@@ -3,6 +3,7 @@ import { AppSidebar } from "@/components/AppSidebar";
 import { useLang } from "@/contexts/LangContext";
 import { Button } from "@/components/ui/button";
 import { Languages } from "lucide-react";
+import { Separator } from "@/components/ui/separator";
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   const { t, lang, setLang, isRTL } = useLang();
@@ -12,18 +13,19 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <div className="min-h-screen flex w-full">
         <AppSidebar />
         <div className="flex-1 flex flex-col">
-          <header className="h-12 flex items-center justify-between border-b px-4">
-            <div className="flex items-center">
+          <header className="h-14 flex items-center justify-between border-b bg-card/80 backdrop-blur-sm px-3 md:px-5 sticky top-0 z-10">
+            <div className="flex items-center min-w-0 gap-2">
               <SidebarTrigger />
-              <h1 className="ml-3 text-lg font-semibold text-foreground">{t.appTitle}</h1>
+              <Separator orientation="vertical" className="h-5 hidden md:block" />
+              <h1 className="ml-1 md:ml-2 text-sm md:text-base font-semibold text-foreground truncate">{t.appTitle}</h1>
             </div>
             <Button
-              variant="ghost"
+              variant="outline"
               size="sm"
               onClick={() => setLang(lang === "en" ? "ur" : "en")}
-              className="gap-2"
+              className="gap-2 text-xs h-8"
             >
-              <Languages className="h-4 w-4" />
+              <Languages className="h-3.5 w-3.5" />
               {lang === "en" ? "اردو" : "English"}
             </Button>
           </header>

@@ -1,4 +1,4 @@
-import { LayoutDashboard, Scissors, Package, FileBarChart, Users, LogOut } from "lucide-react";
+import { LayoutDashboard, Scissors, Package, FileBarChart, Users, LogOut, Wallet } from "lucide-react";
 import { NavLink } from "@/components/NavLink";
 import { useAuth } from "@/contexts/AuthContext";
 import { useLang } from "@/contexts/LangContext";
@@ -27,6 +27,7 @@ export function AppSidebar() {
     { title: t.clothSales, url: "/cloth-sales", icon: Scissors },
     { title: t.cartonSales, url: "/carton-sales", icon: Package },
     { title: t.customers, url: "/customers", icon: Users },
+    { title: t.expenses, url: "/expenses", icon: Wallet },
     { title: t.reports, url: "/reports", icon: FileBarChart },
   ];
 
