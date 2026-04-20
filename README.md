@@ -63,12 +63,6 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ---
 
-## Screenshots
-
-> Add screenshots here — recruiters almost always look for these on a POS project.
-
----
-
 ## Author
 
 **Syed Umer Mujahid Hassni**  
