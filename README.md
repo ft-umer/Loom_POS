@@ -1,73 +1,75 @@
-# Welcome to your Lovable project
+# Loom POS — Point of Sale System
 
-## Project info
+A full-featured Point of Sale (POS) web application built for retail businesses. Designed for managing sales, inventory, invoices, and daily reports from a single dashboard.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+🔗 **Live Demo:** [loom-pos.vercel.app](https://loom-pos.vercel.app)
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## Features
 
-**Use Lovable**
+- **Sales Management** — Process transactions quickly with a clean, intuitive interface
+- **Inventory Tracking** — Monitor stock levels in real time, get low-stock alerts
+- **Invoice Generation** — Auto-generate printable PDF invoices for every sale
+- **Daily Reports** — Summary of daily sales, revenue, and top-selling products
+- **Product Management** — Add, edit, and categorize products with ease
+- **Responsive UI** — Works on desktop and tablet screens
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+---
 
-Changes made via Lovable will be committed automatically to this repo.
+## Tech Stack
 
-**Use your preferred IDE**
+- **Framework:** React with Vite
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS + shadcn/ui
+- **Testing:** Vitest
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Getting Started
 
-Follow these steps:
+### Prerequisites
+- Node.js v18+
+- npm or bun
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Installation
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+```bash
+# Clone the repo
+git clone https://github.com/ft-umer/Loom_POS.git
+cd Loom_POS
 
-# Step 3: Install the necessary dependencies.
-npm i
+# Install dependencies
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## Project Structure
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```
+├── src/
+│   ├── components/    # Reusable UI components
+│   ├── pages/         # Main views (Dashboard, Sales, Inventory, Reports)
+│   ├── hooks/         # Custom React hooks
+│   └── lib/           # Utility functions
+└── public/            # Static assets
+```
 
-## What technologies are used for this project?
+---
 
-This project is built with:
+## Screenshots
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+> Add screenshots here — recruiters almost always look for these on a POS project.
 
-## How can I deploy this project?
+---
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+## Author
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+**Syed Umer Mujahid Hassni**  
+[LinkedIn](https://www.linkedin.com/in/syedumer-dev) · [Portfolio](https://umermujahidhassniportfolio.vercel.app/)
